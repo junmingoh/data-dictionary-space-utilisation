@@ -109,8 +109,6 @@ Do not promote a Glue table or “latest” prefix as authoritative solely becau
 
 ## Questions to resolve during discovery
 
-- What exact object/table did Howard mean by “studentlatest”, and is it a TIMS-produced latest snapshot or a downstream joined dataset?
-- Does `month=03` exist, and are month folders snapshots, daily partitions, or increments?
 - What is the intended TIMS record grain and the business definition of the candidate student key?
 - Are there known refresh schedules, source-system release dates, or intentional historical backfills that explain row/value changes?
 - Which fields and code meanings can the TIMS owner confirm? Keep inferred definitions visibly labeled until confirmed.
