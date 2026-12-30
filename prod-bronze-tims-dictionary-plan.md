@@ -15,8 +15,7 @@ The attached documents contain ERMS-specific findings and recommendations. Treat
 ## Working hypotheses to validate first
 
 1. The monthly comparison target is `StudentClassChanges.parquet`, under a date-partitioned `tims-parquet/year=2026/month=MM/day=DD/` path. March is confirmed at `day=01`; check other months rather than assuming the same day.
-2. Howard’s “studentlatest” may refer to another starting source/table or may be the latest StudentClassChanges export. Find its exact spelling and location, then clarify how it relates to these monthly files before treating it as the canonical starting point.
-3. Compare the `StudentClassChanges.parquet` object from each available `month=03` through `month=12` folder. If a month has multiple day folders or files, choose a consistent monthly snapshot rule (such as the latest valid object) and state it. Determine whether the files are full snapshots or increments before interpreting row changes.
+2. Compare the `StudentClassChanges.parquet` object from each available `month=03` through `month=12` folder. If a month has multiple day folders or files, choose a consistent monthly snapshot rule (such as the latest valid object) and state it. Determine whether the files are full snapshots or increments before interpreting row changes.
 
 ## Work plan
 
